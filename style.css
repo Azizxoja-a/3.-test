@@ -1,0 +1,157 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background: #000000;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header {
+    background: #272C3D;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bosh {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 550px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+}
+
+a {
+    font-family: Quantico;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+a:hover {
+    color: #FF9C28;
+}
+
+.boshi {
+    display: flex;
+    gap: 38px;
+}
+
+input {
+    width: 241.8699951171875px;
+    height: 30px;
+    border-radius: 5px;
+    background: #404864;
+    border: 1px solid #404864;
+}
+
+select {
+    width: 165.49000549316406px;
+    height: 30px;
+    background-color: #00000080;
+    color: white;
+    border: none;
+}
+
+.section-one img {
+    width: 1440px;
+}
+
+.section-two {
+    height: 399px;
+}
+
+.section-three{
+    background: #1B1E27 ;
+    padding-top: 100px;
+    padding-bottom: 10px;
+}
+
+h2 {
+    margin-left: 650px;
+    color: white;
+    font-family: Quantico;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.img {
+    margin-left: 125px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 41px;
+}
+
+.cook {
+    color: white;
+    display: flex;
+gap: 20px;
+margin-top: 20px;
+}
+
+.h3 {
+    font-family: Quantico;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.sss {
+    width: 740px;
+    height: 298px;
+    margin-left: 300px;
+    color: white;
+    margin-bottom: 100px;
+}
+
+p{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+footer{
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.pas{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 800px;
+}
